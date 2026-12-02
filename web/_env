@@ -1,0 +1,6 @@
+DATABASE_URL=postgresql://admin:password@localhost:5432/neondb
+BETTER_AUTH_URL=http://localhost:3000
+BETTER_AUTH_SECRET=hogehoge
+CLIENT_ID=hogehoge
+CLIENT_SECRET=hogehoge
+AUTH_URL=auth.example.com
